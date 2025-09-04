@@ -1,0 +1,17 @@
+.navbar{
+    background-color: black;
+}
+.img-container{
+    width: 400px;
+    height: 400px;
+    margin: auto;
+    align-self: auto;
+}
+.port-container{
+    margin: auto;
+    width: 1000px;
+}
+.manage{
+    margin: auto;
+    gap: 20px;
+}
